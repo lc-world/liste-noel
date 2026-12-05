@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="La liste de Noël de Louis : cinq idées de cadeaux à découvrir.">
+  <title>La liste de Noël de Louis !!! 🎄</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101522;
+      --panel: rgba(255,255,255,.075);
+      --line: rgba(255,255,255,.13);
+      --text: #f7f8fc;
+      --muted: #b9c1d2;
+      --gold: #f5ca75;
+      --green: #83d6ae;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(35,120,88,.28), transparent 34rem),
+        radial-gradient(ellipse at 88% 18%, rgba(174,125,48,.20), transparent 30rem),
+        var(--bg);
+    }
+    .wrap { width: min(1050px, calc(100% - 32px)); margin: 0 auto; padding: 54px 0 42px; }
+    header { text-align: center; margin-bottom: 38px; }
+    .eyebrow {
+      display: inline-block; padding: 7px 13px; border: 1px solid var(--line);
+      border-radius: 999px; color: var(--green); font-size: .82rem; letter-spacing: .08em;
+      text-transform: uppercase; background: rgba(255,255,255,.04);
+    }
+    h1 { margin: 18px 0 12px; font-size: clamp(2.2rem, 7vw, 4.5rem); line-height: 1.04; letter-spacing: -.055em; }
+    h1 span { color: var(--gold); }
+    .intro { max-width: 600px; margin: 0 auto; color: var(--muted); line-height: 1.7; font-size: 1.05rem; }
+    .ornament { margin-top: 20px; font-size: 1.35rem; letter-spacing: .45em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 18px; }
+    .gift {
+      position: relative; overflow: hidden; min-height: 245px; padding: 24px;
+      border: 1px solid var(--line); border-radius: 22px;
+      background: linear-gradient(145deg, rgba(255,255,255,.095), rgba(255,255,255,.035));
+      box-shadow: 0 16px 45px rgba(0,0,0,.16);
+      display: flex; flex-direction: column;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .gift:hover { transform: translateY(-4px); border-color: rgba(245,202,117,.55); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .number { color: var(--gold); font-weight: 800; font-size: .88rem; letter-spacing: .1em; }
+    .emoji { font-size: 2rem; }
+    h2 { margin: 20px 0 9px; font-size: 1.35rem; letter-spacing: -.02em; }
+    .desc { color: var(--muted); line-height: 1.6; margin: 0 0 22px; }
+    .link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      margin-top: auto; padding: 12px 16px; border-radius: 12px;
+      background: var(--gold); color: #242014; text-decoration: none; font-weight: 750;
+      transition: filter .2s ease, transform .2s ease;
+    }
+    .link:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    footer { margin-top: 34px; text-align: center; color: var(--muted); font-size: .9rem; }
+    footer strong { color: var(--gold); }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">🎁 Édition Noël</div>
+      <h1>La liste de Noël<br><span>de Louis !!!</span></h1>
+      <p class="intro">Voici mes idées de cadeaux pour Noël ! Chaque carte contient un lien pour découvrir le cadeau.</p>
+      <div class="ornament" aria-hidden="true">✦ ❄ ✦</div>
+    </header>
+
+    <section class="grid" aria-label="Mes cinq idées de cadeaux">
+      <article class="gift">
+        <div class="top"><span class="number">01 / 05</span><span class="emoji" aria-hidden="true">🤖</span></div>
+        <h2>Abonnement ChatGPT</h2>
+        <p class="desc">Un abonnement à ChatGPT pour profiter de ses fonctionnalités et m'aider dans mes projets.</p>
+        <a class="link" href="https://chatgpt.com/fr-FR/pricing/" target="_blank" rel="noopener noreferrer">Voir les offres <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="gift">
+        <div class="top"><span class="number">02 / 05</span><span class="emoji" aria-hidden="true">🖨️</span></div>
+        <h2>Imprimante 3D Bambu Lab A1 mini</h2>
+        <p class="desc">Une imprimante 3D compacte pour fabriquer mes propres créations.</p>
+        <a class="link" href="https://eu.store.bambulab.com/fr/products/a1-mini" target="_blank" rel="noopener noreferrer">Découvrir l'imprimante <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="gift">
+        <div class="top"><span class="number">03 / 05</span><span class="emoji" aria-hidden="true">🎨</span></div>
+        <h2>LEGO Claude Monet</h2>
+        <p class="desc">Le set LEGO inspiré du tableau « Le Pont au-dessus d'un bassin aux nymphéas » de Claude Monet.</p>
+        <a class="link" href="https://www.lego.com/fr-fr/product/claude-monet-bridge-over-a-pond-of-water-lilies-31220" target="_blank" rel="noopener noreferrer">Voir le set LEGO <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="gift">
+        <div class="top"><span class="number">04 / 05</span><span class="emoji" aria-hidden="true">⌨️</span></div>
+        <h2>Clavier magnétique UNCHAINED</h2>
+        <p class="desc">Un clavier magnétique 65 % UNCHAINED de Tryhard Gear.</p>
+        <a class="link" href="https://tryhard-gear.com/products/clavier-magnetique-65-unchained" target="_blank" rel="noopener noreferrer">Découvrir le clavier <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="gift">
+        <div class="top"><span class="number">05 / 05</span><span class="emoji" aria-hidden="true">📘</span></div>
+        <h2>Coder avec l'IA pour les nuls</h2>
+        <p class="desc">Un livre pour découvrir comment coder avec l'aide de l'intelligence artificielle.</p>
+        <a class="link" href="https://www.fnac.com/a20447248/Pour-Les-Nuls-Coder-avec-l-IA-pour-les-Nuls-Chris-Minnick" target="_blank" rel="noopener noreferrer">Voir le livre <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <footer>Fait avec <strong>❤️</strong> et un peu de magie de Noël · <strong>Joyeuses fêtes !</strong> 🎄</footer>
+  </main>
+</body>
+</html>
